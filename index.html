@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mohit Modi | Video Editor & Freelancer</title>
   <meta name="description" content="Mohit Modi – Professional Video Editor, Freelancer, and AI Enthusiast. Creating stunning visual stories through expert editing and creative content." />
-  <meta name="keywords" content="Mohit Modi, Video Editor, Freelancer, AI Solutions, SMTP Setup, Gujarat" />
+  <meta name="keywords" content="Mohit Modi, Video Editor, Freelancer, AI Solutions, Mehsana - Gujarat" />
   <meta property="og:title" content="Mohit Modi | Video Editor & Freelancer" />
   <meta property="og:description" content="Professional Video Editor, Freelancer, and AI Enthusiast based in Gujarat, India." />
   <meta property="og:type" content="website" />
@@ -1118,7 +1118,7 @@
           <p class="reveal reveal-delay-2">
             Currently pursuing my B.Tech in Computer Engineering with AI at Ganpat University,
             I bridge the gap between creative content and intelligent technology — offering end-to-end
-            solutions from video editing to AI-based tools and SMTP configurations.
+            solutions from video editing to AI-based tools
           </p>
           <p class="reveal reveal-delay-3">
             Whether it's a social media reel, a corporate documentary, or a complex AI-powered pipeline,
@@ -1130,7 +1130,6 @@
             <span class="skill-tag">After Effects</span>
             <span class="skill-tag">DaVinci Resolve</span>
             <span class="skill-tag">Freelancing</span>
-            <span class="skill-tag">SMTP Setup</span>
             <span class="skill-tag">AI Solutions</span>
             <span class="skill-tag">Python</span>
             <span class="skill-tag">Machine Learning</span>
@@ -1190,12 +1189,6 @@
           <div class="service-desc">End-to-end project delivery for individuals and businesses — from concept to final delivery, with timely communication and professional quality.</div>
           <div class="service-arrow">Learn More →</div>
         </div>
-        <div class="service-card reveal reveal-delay-2">
-          <div class="service-icon">📧</div>
-          <div class="service-title">SMTP Email Setup</div>
-          <div class="service-desc">Complete SMTP configuration for web applications — transactional emails, bulk mailing, email authentication (SPF, DKIM, DMARC), and deliverability optimization.</div>
-          <div class="service-arrow">Learn More →</div>
-        </div>
         <div class="service-card reveal reveal-delay-3">
           <div class="service-icon">🤖</div>
           <div class="service-title">AI-Based Solutions</div>
@@ -1228,10 +1221,6 @@
       <p style="color:var(--text-muted);margin-bottom:2rem;max-width:500px;" class="reveal reveal-delay-2">A curated selection of video editing and creative projects.</p>
       <div class="portfolio-filter reveal reveal-delay-2">
         <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="commercial">Commercial</button>
-        <button class="filter-btn" data-filter="social">Social Media</button>
-        <button class="filter-btn" data-filter="documentary">Documentary</button>
-        <button class="filter-btn" data-filter="motion">Motion Graphics</button>
       </div>
       <div class="portfolio-grid" id="portfolio-grid">
 
@@ -1247,7 +1236,7 @@
             </div>
             <div class="portfolio-play">▶</div>
             <div class="portfolio-overlay">
-              <div class="portfolio-category">Commercial</div>
+              <div class="portfolio-category">1</div>
               <div class="portfolio-name">WOMEN HAIR TRANSFORMATION WITH CLIENT VOICE REEL</div>
             </div>
           </div>
@@ -1265,7 +1254,7 @@
             </div>
             <div class="portfolio-play">▶</div>
             <div class="portfolio-overlay">
-              <div class="portfolio-category">Social Media</div>
+              <div class="portfolio-category">2</div>
               <div class="portfolio-name">SHOP OPENING REEL</div>
             </div>
           </div>
@@ -1283,7 +1272,7 @@
             </div>
             <div class="portfolio-play">▶</div>
             <div class="portfolio-overlay">
-              <div class="portfolio-category">Documentary</div>
+              <div class="portfolio-category">3</div>
               <div class="portfolio-name">VLOG REEL</div>
             </div>
           </div>
@@ -1301,7 +1290,7 @@
             </div>
             <div class="portfolio-play">▶</div>
             <div class="portfolio-overlay">
-              <div class="portfolio-category">Motion Graphics</div>
+              <div class="portfolio-category">4</div>
               <div class="portfolio-name">WOMEN HAIR TRANSFORMATION REEL</div>
             </div>
           </div>
@@ -1319,7 +1308,7 @@
             </div>
             <div class="portfolio-play">▶</div>
             <div class="portfolio-overlay">
-              <div class="portfolio-category">Commercial</div>
+              <div class="portfolio-category">5</div>
               <div class="portfolio-name">MAKEUP REEL</div>
             </div>
           </div>
@@ -1413,7 +1402,9 @@
   <!-- ========================= SCRIPTS ========================= -->
   <script>
     /* ---- EmailJS Init ---- */
-    emailjs.init('UXMQJC4Xuoc8cO3lf');
+    (function() {
+      emailjs.init('UXMQJC4Xuoc8cO3lf'); // Replace with your EmailJS user ID
+    })();
 
     /* ---- LOADER ---- */
     window.addEventListener('load', () => {
@@ -1599,7 +1590,7 @@
 
       try {
         const SERVICE_ID  = 'service_ek9is0a';
-        const TEMPLATE_ID = 'template_2qhrbrb';
+        const TEMPLATE_ID = 'template_4qlymuh';
 
         await emailjs.send(SERVICE_ID, TEMPLATE_ID, {
           from_name:    name,
@@ -1619,7 +1610,7 @@
           document.getElementById('form-success').style.borderColor = 'rgba(245,200,66,0.3)';
           document.getElementById('form-success').style.color = 'var(--accent-gold)';
           document.getElementById('form-success').textContent =
-            '✉ Form validated! To enable email sending, configure EmailJS with your credentials. See the SMTP_SETUP.md file for instructions.';
+            '✉ Form validated! To enable email sending, configure EmailJS with your credentials.';
           document.getElementById('form-success').classList.add('visible');
           document.getElementById('contact-form').reset();
         } else {
